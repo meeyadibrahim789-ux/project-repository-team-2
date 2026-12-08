@@ -1,5 +1,4 @@
-Description of the User Story Board
-E-Commerce Management System
+
 Our user story board shows what different people need from the E-Commerce Management System. It includes 24 stories for customers, store owners, managers, administrators, and features they all use. Each story explains what someone wants to do, why they need it, and how we will know it works. The cards also show priority, so the team can see which features matter most when planning the work.
 The board has five columns: Backlog, Ready, In Progress, Review/Test, and Done. We have placed the stories in Backlog because the project documents do not show the progress of each feature. When a story is clear enough to work on, it can move to Ready. It moves to In Progress while the team builds it, then to Review/Test when the feature is ready to check. A story reaches Done after it passes its acceptance criteria. This makes it easy to see where the work stands without guessing that something has already been finished.
 Customer and Store Owner stories
